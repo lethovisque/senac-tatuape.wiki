@@ -45,7 +45,10 @@
   - **F** → Sem vídeo integrado  
   - **X3D** → Mais cache (ótimo para jogos)  
   - **U** → Notebooks  
-- **Exemplo top para jogos** → Ryzen 7 9800X3D  
+- **Exemplo top para jogos** → Ryzen 7 9800X3D 
+- **Soquetes**
+  - Am4 → 1000 - 5000
+  - Am5 → 7000 - 9000
 
 ### Intel Core
 - **Família** → i3, i5, i7, i9 (1ª até 14ª geração)  
@@ -75,3 +78,55 @@
 - **Cores/Threads**  
   - 6C/12T → bom para jogos  
   - 8C/16T → ótimo para jogos e multit
+
+---
+
+## ⚡ Transistores e Circuitos
+- **Transistor PNP/PNPM** → funcionam como "neurônios digitais"  
+- **Circuito integrado (CI)** → conjunto de transistores e componentes em um chip  
+- **Problema** → quanto mais energia consome, mais calor gera  
+- **Escala**  
+  - 1 nanômetro = 0,0000001 mm  
+  - 20 Ångstrons ≈ 0,2 nm → medida usada em chips modernos  
+- Quanto **menor o transistor** → **menos calor e energia consumida**
+
+---
+
+## 🧮 Processamento
+- **IPC (Instruções por Ciclo)** → eficiência de um processador em cada ciclo de clock  
+- **TDP (Thermal Design Power)** → medida de consumo energético + calor máximo que a CPU/GPU dissipa  
+- **PBO (Precision Boost Overdrive – AMD)** → recurso de overclock automático  
+- **Stock** → estado original de fábrica (sem overclock ou modificações)
+- **IHS (Integrated Heat Spreader)** → tampa metálica que cobre o processador para dissipar calor    
+
+---
+
+## 🏭 Indústria de Chips
+- **TSMC** → maior fabricante de semicondutores (Taiwan)  
+
+---
+
+## ⚡ Eletricidade Básica
+- **Corrente elétrica** → medida em **Amperes (A)**  
+
+---
+
+## 🎮 Desempenho em Jogos
+- **FPS (Frames por Segundo)**  
+  - **Média** → número médio de quadros renderizados  
+  - **1% low** → estabilidade mínima (quando o jogo "engasga")  
+- **CPU Bound** → limitação de desempenho causada pelo processador  
+- **GPU Bound** → limitação de desempenho causada pela placa de vídeo  
+
+---
+
+## 🏆 Exemplo de Processadores
+- **Ryzen 5 7600X** → processador da AMD - raras no Brasil 
+- **Ryzen 7 5800X3D / 7600X3D / 9600X3D** → versões com cache X3D (ótimas para jogos)  
+
+---
+
+## 📺 Canais para Estudo
+- **Peperaio Hardware**  
+- **Lockgamer**
+
