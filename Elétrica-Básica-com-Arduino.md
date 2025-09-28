@@ -1,0 +1,1 @@
+tambem está tudo no caderno
