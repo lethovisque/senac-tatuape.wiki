@@ -1,0 +1,1 @@
+UC1/02-EletricaBasica/Aula01-Lousa-05-09-2025.pdf
