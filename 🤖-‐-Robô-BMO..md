@@ -1,17 +1,21 @@
 
-# 🤖 Projeto: Robô que Desvia  
+# 🤖 Projeto: BMO.  
 
 <h3 aling= "center" >ilustração do Projeto:</h3>
 <h1 aling= "center" ><img width="928" height="992" alt="robo-desvia-ilustraçao" src="https://github.com/user-attachments/assets/0f8a83d5-f849-4357-91be-42823ce7fa0a" /></h1>
 
 
-## 📦 Lista de Materiais  
-- Chassi robótico  
+## 📦 Lista de Materiais - Com *sucata*.  
+
+- 1 Chassi robótico  
 - 2 Motores  
-- 2 Rodas  
-- Baterias  
-- Chave de fim de curso (sensor de contato)  
-- Sucata (estrutura de suporte e proteção do robô)  
+- 2 Rodas 
+- 1 roda boba 
+- 2 compartimento de pilhas
+- 8 Baterias  
+- 2 Chave de fim de curso (sensor de contato) 
+- 1 Chave geral 
+- fios do circuito do robô 
 
 ---
 
@@ -44,4 +48,21 @@
 
 - começo: dia **24/09**
 - duração: até segunda e quarta/ **29/09-01/10**
+
+### Documentação
+
+###  Robô que desvia 
+
+### Aula 1
+
+Na primeira aula começamos testando as pilhas com o multímetro para ver se funcionavam, depois conectamos elas ao suporte de pilhas, depois prendemos as baterias e ao robô usando o "enforca gato" e usando uma fita dupla face colocamos o suporte pilhas no robô, em seguida aprendemos a soldar e desencapar os fios, depois de desencapar os fios soldamos quatro fios nas duas bateria ,também colocamos as duas rodas de trás e uma da frente, encerrando assim o primeiro dia.
+
+### Aula 2 
+
+Começamos a segunda aula arrumando os fios para soldar na chave liga e desliga, e nos sensores, depois começamos a soldar fios na chave liga e desliga, e no sensores, depois de soldar tudo ligamos, ligamos ele, ligou corretamente mas estava andando de ré, e as antenas não estavam trocando a direção, e assim encerramos o segundo dia. 
+
+### Aula 3
+
+
+
  
