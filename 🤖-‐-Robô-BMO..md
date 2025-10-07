@@ -1,5 +1,5 @@
 
-# 🤖 Projeto: BMO.  
+## Projeto: BMO.  
 
 <h3 aling= "center" >ilustração do Projeto:</h3>
 <h1 aling= "center" ><img width="928" height="992" alt="robo-desvia-ilustraçao" src="https://github.com/user-attachments/assets/0f8a83d5-f849-4357-91be-42823ce7fa0a" /></h1>
