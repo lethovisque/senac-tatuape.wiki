@@ -179,3 +179,42 @@ Processador AMD Ryzen 5 5600GT, 3.6GHz (4.6GHz Turbo),
 
 Placa Mãe Colorful CVN B550M Gaming Frozen V15, Chipset B550, 
 AMD AM4, MATX, DDR4, Branco
+
+## Fonte
+
+pbo - power limite aberto, para deixar o consumo mais alto
+
+dimensionar a fonte
+
+gabinete, ver se cabe.
+
+tamanho da placa mae
+itx - micro atx - atx - e-atx
+tamanho da placa de video
+water cooler, ver se dar suporte para ele
+air cooler
+
+### dica para gabinetes
+
+aquário, cover - esconde a fonte e os fios.
+
+aquário, câmera dupla - a fonte fica atrás da placa mãe
+
+tomar cuidado com gabinetes brancos, que amarela
+gabinetes grandes são melhores.
+
+nvme- ja vem espetado na placa mãe
+
+cpu = air cooler 
+
+sfx
+
+cabo wizler - placa mae de lado
+
+4 slots é micro atx
+
+se tiver 7 é para atx
+
+marcas - lian li
+
+tolerancia da fonte - 5 - 11,9 
