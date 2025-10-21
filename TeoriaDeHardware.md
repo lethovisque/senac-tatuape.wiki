@@ -218,3 +218,25 @@ se tiver 7 é para atx
 marcas - lian li
 
 tolerancia da fonte - 5 - 11,9 
+
+---
+
+primeiro pedir um documento - uma OS(ordem de Serviço)
+
+Te(tentativa e erro)
+
+não dar video - pior erro, pois tem varias possibilidades
+
+digi system - serviço de suporte tecnico
+
+se tiver barulho do windows o computador esta funcionando, pode ser o problema o monitor ou o cabo 
+
+se o problema acontecer antes do boot o problema nao é do windows
+
+"tem algum arquivo no computador que tem que fazer backup" - fazer sempre a pergunta e se caso tiver tiver o preço a parte.
+- sempre colocar na OS 
+ 
+bips
+-------  ---------  --------- memoria ram
+
+------ - - - placa video
