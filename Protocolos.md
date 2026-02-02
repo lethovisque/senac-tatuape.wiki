@@ -1,26 +1,27 @@
-icmp - PING ---> teste
+**icmp** - PING ---> teste
 
-http - site nao seguro, aqueles que aparecem notificações de sites nao confiaveis
+**http** - site nao seguro, aqueles que aparecem notificações de sites nao confiaveis
 
-https - protocolo de internet seguro
+**https** - protocolo de internet seguro
 
-protocolo TCP --> ele converte para exceder o site com todas as informações, e entrega tudo, sem nenhuma perca.
+**protocolo TCP** --> ele converte para exceder o site com todas as informações, e entrega tudo, sem nenhuma perca.
 
-protocolo UDP --> responsavel pelas ligaçoes, entrega em tempo real, como programas de televisão. (ele pode perder pacote na viagem, mais de qualquer forma tem que ser entregue por ser em tempo real)
+**protocolo UDP** --> responsavel pelas ligaçoes, entrega em tempo real, como programas de televisão. (ele pode perder pacote na viagem, mais de qualquer forma tem que ser entregue por ser em tempo real)
 
-SMTP - é feito para envio de e-mail
+**SMTP** - é feito para envio de e-mail
 
-IMEP - para receber o e-mail
+**IMEP** - para receber o e-mail
 
-DHCP - é configurado no roteador para enviar os IP das maquinas, para facilitar 
+**DHCP** - é configurado no roteador para enviar os IP das maquinas, para facilitar 
 
-DNS - converte o IP para nome, ou até o inverso
+**DNS** - converte o IP para nome, ou até o inverso
 
-TFTP - protocolo de transferencia de arquivo, é usado para essa transferencia de arquivos no computador
+**TFTP** - protocolo de transferencia de arquivo, é usado para essa transferencia de arquivos no computador
 
-NTP - Sincronização dos horarios
+**NTP** - Sincronização dos horarios
 
 ---
+Um pouco mais explicado:
 
 **ICMP** – usado para testes de conectividade na rede, como o comando PING.
 
@@ -58,16 +59,20 @@ todos os computadores obrigatopriamente tem que ter ip
 
 ---
 
-camada osi
+### Camada OSI
 
-As 7 Camadas do Modelo OSI (Do topo para a base):
+_**As 7 Camadas do Modelo OSI (Do topo para a base):**_
 
 7. Aplicação: Interface direta com o usuário e aplicativos (navegadores, e-mail).
 
 6. Apresentação: Tradução, criptografia e compressão de dados para garantir que a sintaxe seja entendida.
 
 5. Sessão: Estabelece, gerencia e finaliza conexões (sessões) entre aplicações.
+
 4. Transporte: Garante a entrega confiável, controle de fluxo e correção de erros fim-a-fim (ex: TCP/UDP).
+
 3. Rede: Determina o melhor caminho (roteamento) e endereçamento lógico (IP).
+
 2. Enlace de Dados: Fornece transferência de dados sem erros e física, usando endereçamento MAC.
+
 1. Física: Transmissão de bits brutos através de meios físicos (cabos, rádio, elétrico). 
